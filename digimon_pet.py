@@ -5,8 +5,14 @@ from pathlib import Path
 import xml.etree.ElementTree as ET
 
 SVG_PATH = Path(__file__).with_name("digimon.svg")
+SVG_NS = "http://www.w3.org/2000/svg"
+ET.register_namespace("", SVG_NS)
 STAGES = ["Botamon", "Koromon", "Agumon"]
 COLORS = {"Botamon": "#f4a261", "Koromon": "#f28482", "Agumon": "#e76f51"}
+
+
+def svg_tag(tag: str) -> str:
+    return f"{{{SVG_NS}}}{tag}"
 
 
 def required_int(root: ET.Element, key: str) -> int:
@@ -20,21 +26,22 @@ def required_int(root: ET.Element, key: str) -> int:
 
 
 def text_element(root: ET.Element, element_id: str) -> ET.Element:
-    for element in root.iter("text"):
+    for element in root.iter(svg_tag("text")):
         if element.get("id") == element_id:
             return element
     raise ValueError(f"digimon.svg is missing text element {element_id}")
 
 
 def add(parent: ET.Element, tag: str, **attributes: str) -> ET.Element:
-    return ET.SubElement(parent, tag, attributes)
+    return ET.SubElement(parent, svg_tag(tag), attributes)
 
 
 def draw_digimon(root: ET.Element, stage: str) -> None:
-    portrait = next((node for node in root.iter("g") if node.get("id") == "digimon"), None)
+    portrait = next((node for node in root.iter(svg_tag("g")) if node.get("id") == "digimon"), None)
     if portrait is None:
         raise ValueError("digimon.svg is missing the digimon drawing group")
     portrait.clear()
+    portrait.set("id", "digimon")
     color = COLORS[stage]
 
     if stage == "Agumon":
