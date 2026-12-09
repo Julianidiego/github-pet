@@ -1,0 +1,36 @@
+name: Actualizar Digimon V-Pet
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-pet:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Ejecutar motor Digimon
+        run: python3 digimon_pet.py
+
+      - name: Guardar nuevo estado del SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add digimon.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: actualizar Digimon V-Pet"
+            git push
+          fi

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title description" data-stage="Botamon" data-hunger="100" data-energy="100" data-age="0" data-care-mistakes="0">
+  <title id="title">Digimon V-Pet</title>
+  <desc id="description">Estado actual de tu Digimon V-Pet</desc>
+  <rect width="640" height="360" rx="24" fill="#17233b" />
+  <rect x="24" y="24" width="592" height="312" rx="18" fill="#f4f1de" />
+  <text x="52" y="74" fill="#17233b" font-family="sans-serif" font-size="25" font-weight="bold">DIGIMON V-PET</text>
+  <g id="digimon" />
+  <text id="stage-name" x="390" y="145" fill="#17233b" font-family="sans-serif" font-size="30" font-weight="bold">Botamon</text>
+  <text x="390" y="180" fill="#4b5563" font-family="sans-serif" font-size="16">Edad</text>
+  <text id="age-value" x="510" y="180" fill="#17233b" font-family="sans-serif" font-size="16">0 ciclos</text>
+  <text x="390" y="220" fill="#4b5563" font-family="sans-serif" font-size="16">Hambre</text>
+  <text id="hunger-value" x="510" y="220" fill="#17233b" font-family="sans-serif" font-size="16">100%</text>
+  <text x="390" y="250" fill="#4b5563" font-family="sans-serif" font-size="16">Energía</text>
+  <text id="energy-value" x="510" y="250" fill="#17233b" font-family="sans-serif" font-size="16">100%</text>
+  <text x="390" y="280" fill="#4b5563" font-family="sans-serif" font-size="16">Errores de cuidado</text>
+  <text id="care-value" x="560" y="280" fill="#17233b" font-family="sans-serif" font-size="16">0</text>
+</svg>
