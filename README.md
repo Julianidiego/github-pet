@@ -2,6 +2,8 @@
 
 Un Digimon V-Pet sencillo que actualiza su estado en `digimon.svg` mediante GitHub Actions.
 
+El Digimon se anima con un movimiento suave y su estado actualizado se muestra en el README del perfil de GitHub.
+
 ## Cómo funciona
 
 - La acción corre cada seis horas, al hacer push a `main` y cuando se inicia manualmente desde la pestaña **Actions**.

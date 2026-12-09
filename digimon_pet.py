@@ -58,6 +58,15 @@ def draw_digimon(root: ET.Element, stage: str) -> None:
     add(portrait, "ellipse", cx="222", cy="219", rx="7", ry="10", fill="#292929")
     add(portrait, "ellipse", cx="260", cy="219", rx="7", ry="10", fill="#292929")
     add(portrait, "path", d="M229 246 Q241 255 253 246", fill="none", stroke="#4b3028", **{"stroke-width": "4", "stroke-linecap": "round"})
+    add(
+        portrait,
+        "animateTransform",
+        attributeName="transform",
+        type="translate",
+        values="0 0;0 -8;0 0",
+        dur="1.2s",
+        repeatCount="indefinite",
+    )
 
 
 def main() -> None:

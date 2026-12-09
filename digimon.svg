@@ -5,7 +5,7 @@
   <rect width="640" height="360" rx="24" fill="#17233b" />
   <rect x="24" y="24" width="592" height="312" rx="18" fill="#f4f1de" />
   <text x="52" y="74" fill="#17233b" font-family="sans-serif" font-size="25" font-weight="bold">DIGIMON V-PET</text>
-  <g id="digimon"><circle cx="241" cy="224" r="52" fill="#f4a261" stroke="#4b3028" stroke-width="5" /><ellipse cx="222" cy="219" rx="7" ry="10" fill="#292929" /><ellipse cx="260" cy="219" rx="7" ry="10" fill="#292929" /><path d="M229 246 Q241 255 253 246" fill="none" stroke="#4b3028" stroke-width="4" stroke-linecap="round" /></g><text id="stage-name" x="390" y="145" fill="#17233b" font-family="sans-serif" font-size="30" font-weight="bold">Botamon</text>
+  <g id="digimon"><circle cx="241" cy="224" r="52" fill="#f4a261" stroke="#4b3028" stroke-width="5" /><ellipse cx="222" cy="219" rx="7" ry="10" fill="#292929" /><ellipse cx="260" cy="219" rx="7" ry="10" fill="#292929" /><path d="M229 246 Q241 255 253 246" fill="none" stroke="#4b3028" stroke-width="4" stroke-linecap="round" /><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="1.2s" repeatCount="indefinite" /></g><text id="stage-name" x="390" y="145" fill="#17233b" font-family="sans-serif" font-size="30" font-weight="bold">Botamon</text>
   <text x="390" y="180" fill="#4b5563" font-family="sans-serif" font-size="16">Edad</text>
   <text id="age-value" x="510" y="180" fill="#17233b" font-family="sans-serif" font-size="16">1 ciclos</text>
   <text x="390" y="220" fill="#4b5563" font-family="sans-serif" font-size="16">Hambre</text>
