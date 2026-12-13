@@ -1,17 +1,17 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title description" data-stage="Koromon" data-hunger="50" data-energy="75" data-age="5" data-care-mistakes="0">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title description" data-stage="Agumon" data-hunger="40" data-energy="70" data-age="6" data-care-mistakes="0">
   <title id="title">Digimon V-Pet</title>
   <desc id="description">Estado actual de tu Digimon V-Pet</desc>
   <rect width="640" height="360" rx="24" fill="#17233b" />
   <rect x="24" y="24" width="592" height="312" rx="18" fill="#f4f1de" />
   <text x="52" y="74" fill="#17233b" font-family="sans-serif" font-size="25" font-weight="bold">DIGIMON V-PET</text>
-  <g id="digimon"><circle cx="241" cy="224" r="64" fill="#f28482" stroke="#4b3028" stroke-width="5" /><path d="M191 185 L177 157 L211 176 M270 176 L305 157 L290 190" fill="#f28482" stroke="#4b3028" stroke-width="5" stroke-linejoin="round" /><ellipse cx="222" cy="219" rx="7" ry="10" fill="#292929" /><ellipse cx="260" cy="219" rx="7" ry="10" fill="#292929" /><path d="M229 246 Q241 255 253 246" fill="none" stroke="#4b3028" stroke-width="4" stroke-linecap="round" /><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="1.2s" repeatCount="indefinite" /></g><text id="stage-name" x="390" y="145" fill="#17233b" font-family="sans-serif" font-size="30" font-weight="bold">Koromon</text>
+  <g id="digimon"><path d="M190 188 L205 150 L222 178 L240 143 L255 178 L277 151 L292 190" fill="#5b8c5a" /><rect x="191" y="178" width="100" height="105" rx="26" fill="#e76f51" stroke="#4b3028" stroke-width="5" /><rect x="171" y="222" width="29" height="52" rx="12" fill="#e76f51" stroke="#4b3028" stroke-width="5" /><rect x="282" y="222" width="29" height="52" rx="12" fill="#e76f51" stroke="#4b3028" stroke-width="5" /><path d="M215 279 L205 294 M237 281 L232 297 M260 281 L265 297" fill="none" stroke="#fff4df" stroke-width="6" stroke-linecap="round" /><ellipse cx="222" cy="219" rx="7" ry="10" fill="#292929" /><ellipse cx="260" cy="219" rx="7" ry="10" fill="#292929" /><path d="M229 246 Q241 255 253 246" fill="none" stroke="#4b3028" stroke-width="4" stroke-linecap="round" /><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="1.2s" repeatCount="indefinite" /></g><text id="stage-name" x="390" y="145" fill="#17233b" font-family="sans-serif" font-size="30" font-weight="bold">Agumon</text>
   <text x="390" y="180" fill="#4b5563" font-family="sans-serif" font-size="16">Edad</text>
-  <text id="age-value" x="510" y="180" fill="#17233b" font-family="sans-serif" font-size="16">5 ciclos</text>
+  <text id="age-value" x="510" y="180" fill="#17233b" font-family="sans-serif" font-size="16">6 ciclos</text>
   <text x="390" y="220" fill="#4b5563" font-family="sans-serif" font-size="16">Hambre</text>
-  <text id="hunger-value" x="510" y="220" fill="#17233b" font-family="sans-serif" font-size="16">50%</text>
+  <text id="hunger-value" x="510" y="220" fill="#17233b" font-family="sans-serif" font-size="16">40%</text>
   <text x="390" y="250" fill="#4b5563" font-family="sans-serif" font-size="16">Energía</text>
-  <text id="energy-value" x="510" y="250" fill="#17233b" font-family="sans-serif" font-size="16">75%</text>
+  <text id="energy-value" x="510" y="250" fill="#17233b" font-family="sans-serif" font-size="16">70%</text>
   <text x="390" y="280" fill="#4b5563" font-family="sans-serif" font-size="16">Errores de cuidado</text>
   <text id="care-value" x="560" y="280" fill="#17233b" font-family="sans-serif" font-size="16">0</text>
 </svg>
