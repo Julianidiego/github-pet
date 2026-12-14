@@ -6,6 +6,8 @@ La línea evolutiva termina en **SkullGreymon**: Botamon → Koromon → Agumon 
 
 ![SkullGreymon en su V-Pet](digimon.svg)
 
+![SkullGreymon](SkullGreymon_B_vg.webp)
+
 ## Cómo funciona
 
 - La acción corre cada seis horas, al hacer push a `main` y cuando se inicia manualmente desde la pestaña **Actions**.
