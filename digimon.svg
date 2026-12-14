@@ -1,17 +1,68 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title description" data-stage="Agumon" data-hunger="40" data-energy="70" data-age="6" data-care-mistakes="0">
-  <title id="title">Digimon V-Pet</title>
-  <desc id="description">Estado actual de tu Digimon V-Pet</desc>
-  <rect width="640" height="360" rx="24" fill="#17233b" />
-  <rect x="24" y="24" width="592" height="312" rx="18" fill="#f4f1de" />
-  <text x="52" y="74" fill="#17233b" font-family="sans-serif" font-size="25" font-weight="bold">DIGIMON V-PET</text>
-  <g id="digimon"><path d="M190 188 L205 150 L222 178 L240 143 L255 178 L277 151 L292 190" fill="#5b8c5a" /><rect x="191" y="178" width="100" height="105" rx="26" fill="#e76f51" stroke="#4b3028" stroke-width="5" /><rect x="171" y="222" width="29" height="52" rx="12" fill="#e76f51" stroke="#4b3028" stroke-width="5" /><rect x="282" y="222" width="29" height="52" rx="12" fill="#e76f51" stroke="#4b3028" stroke-width="5" /><path d="M215 279 L205 294 M237 281 L232 297 M260 281 L265 297" fill="none" stroke="#fff4df" stroke-width="6" stroke-linecap="round" /><ellipse cx="222" cy="219" rx="7" ry="10" fill="#292929" /><ellipse cx="260" cy="219" rx="7" ry="10" fill="#292929" /><path d="M229 246 Q241 255 253 246" fill="none" stroke="#4b3028" stroke-width="4" stroke-linecap="round" /><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="1.2s" repeatCount="indefinite" /></g><text id="stage-name" x="390" y="145" fill="#17233b" font-family="sans-serif" font-size="30" font-weight="bold">Agumon</text>
-  <text x="390" y="180" fill="#4b5563" font-family="sans-serif" font-size="16">Edad</text>
-  <text id="age-value" x="510" y="180" fill="#17233b" font-family="sans-serif" font-size="16">6 ciclos</text>
-  <text x="390" y="220" fill="#4b5563" font-family="sans-serif" font-size="16">Hambre</text>
-  <text id="hunger-value" x="510" y="220" fill="#17233b" font-family="sans-serif" font-size="16">40%</text>
-  <text x="390" y="250" fill="#4b5563" font-family="sans-serif" font-size="16">Energía</text>
-  <text id="energy-value" x="510" y="250" fill="#17233b" font-family="sans-serif" font-size="16">70%</text>
-  <text x="390" y="280" fill="#4b5563" font-family="sans-serif" font-size="16">Errores de cuidado</text>
-  <text id="care-value" x="560" y="280" fill="#17233b" font-family="sans-serif" font-size="16">0</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img" aria-labelledby="title description" data-stage="SkullGreymon" data-hunger="40" data-energy="70" data-age="14" data-care-mistakes="0">
+  <title id="title">SkullGreymon V-Pet</title>
+  <desc id="description">Estado y estadísticas de tu Digimon en un dispositivo V-Pet oscuro.</desc>
+  <defs>
+    <radialGradient id="screen-glow">
+      <stop offset="0" stop-color="#27282b"/>
+      <stop offset="1" stop-color="#090a0d"/>
+    </radialGradient>
+    <linearGradient id="case-shine" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#444448"/>
+      <stop offset="1" stop-color="#252529"/>
+    </linearGradient>
+    <filter id="rune-blur">
+      <feGaussianBlur stdDeviation="1.3"/>
+    </filter>
+  </defs>
+  <rect width="640" height="640" fill="#fff"/>
+  <path d="M225 16h190v92h-190zM225 532h190v92h-190z" fill="#242427"/>
+  <path d="M250 6h140v104H250zM250 530h140v104H250z" fill="#36363a" stroke="#111" stroke-width="4"/>
+  <path d="M110 82Q126 48 170 46L250 55Q320 30 390 55L470 46Q514 48 530 82L583 155Q614 186 608 225L620 300Q629 335 612 370L608 448Q614 486 583 511L530 558Q514 592 470 594L390 585Q320 610 250 585L170 594Q126 592 110 558L57 511Q26 486 32 448L20 370Q3 335 20 300L32 225Q26 186 57 155Z" fill="url(#case-shine)" stroke="#101013" stroke-width="5"/>
+  <path d="M109 90L161 59L202 63L155 153ZM531 90L479 59L438 63L485 153ZM109 550L161 581L202 577L155 487ZM531 550L479 581L438 577L485 487Z" fill="#2c2c30" stroke="#111" stroke-width="3"/>
+  <circle cx="320" cy="320" r="245" fill="#121316" stroke="#08090b" stroke-width="5"/>
+  <circle cx="320" cy="320" r="218" fill="none" stroke="#303238" stroke-width="2"/>
+  <circle cx="320" cy="320" r="202" fill="none" stroke="#555960" stroke-width="2" stroke-dasharray="3 9"/>
+  <g fill="#787d84" font-family="sans-serif" font-size="18" filter="url(#rune-blur)" opacity=".65">
+    <text x="287" y="116">ᚷ ᚨ ᚱ</text><text x="455" y="205">ᛞ ᛟ</text>
+    <text x="458" y="459">ᚹ ᚾ</text><text x="150" y="453">ᛉ ᚲ</text>
+    <text x="145" y="207">ᚠ ᛗ</text>
+  </g>
+  <circle cx="320" cy="320" r="174" fill="url(#screen-glow)" stroke="#090a0d" stroke-width="5"/>
+  <path d="M71 295c0-25 20-45 45-45s45 20 45 45-20 45-45 45-45-20-45-45Z" fill="#08085d" stroke="#080812" stroke-width="5"/>
+  <circle cx="116" cy="295" r="26" fill="#090942" stroke="#05050a" stroke-width="4"/>
+  <path d="M478 218c0-25 20-45 45-45s45 20 45 45-20 45-45 45-45-20-45-45Zm0 204c0-25 20-45 45-45s45 20 45 45-20 45-45 45-45-20-45-45Z" fill="#08085d" stroke="#080812" stroke-width="5"/>
+  <ellipse cx="523" cy="218" rx="22" ry="15" fill="#090942" stroke="#05050a" stroke-width="3"/>
+  <ellipse cx="523" cy="422" rx="22" ry="15" fill="#090942" stroke="#05050a" stroke-width="3"/>
+  <rect x="162" y="201" width="316" height="238" rx="6" fill="#111215" stroke="#08090b" stroke-width="4"/>
+  <text id="stage-name" x="320" y="225" text-anchor="middle" fill="#e1e2e4" font-family="sans-serif" font-size="17" font-weight="bold" letter-spacing="2">SKULLGREYMON</text>
+  <g id="digimon">
+    <g transform="translate(64 100) scale(.8 .68)">
+    <g fill="none" stroke="#17181a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M280 301Q244 280 208 286L181 273M360 301Q396 280 432 286L459 273"/>
+      <path d="M282 325Q247 334 220 359L193 382M358 325Q393 334 420 359L447 382"/>
+      <path d="M301 355L276 386L246 406M339 355L364 386L394 406"/>
+    </g>
+    <g fill="none" stroke="#d8d8d6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M280 301Q244 280 208 286L181 273M360 301Q396 280 432 286L459 273"/>
+      <path d="M282 325Q247 334 220 359L193 382M358 325Q393 334 420 359L447 382"/>
+      <path d="M301 355L276 386L246 406M339 355L364 386L394 406"/>
+    </g>
+    <path d="M304 329Q278 342 283 370L302 383L320 371L338 383L357 370Q362 342 336 329Z" fill="#dadad7" stroke="#17181a" stroke-width="5"/>
+    <path d="M298 346Q320 356 342 346M295 358Q320 368 345 358" fill="none" stroke="#55565a" stroke-width="4"/>
+    <path d="M302 370L300 390L320 405L340 390L338 370M309 390L320 377L331 390" fill="#c8c8c5" stroke="#17181a" stroke-width="4"/>
+    <path d="M320 292L320 346M307 299L333 299M306 314L334 314M308 329L332 329" fill="none" stroke="#ececea" stroke-width="6" stroke-linecap="round"/>
+    <path d="M293 296Q280 274 291 248Q298 233 320 232Q342 233 349 248Q360 274 347 296L340 323Q320 336 300 323Z" fill="#e3e3df" stroke="#17181a" stroke-width="5"/>
+    <path d="M300 270Q320 257 340 270L337 300Q320 314 303 300Z" fill="#27282a" stroke="#77787b" stroke-width="3"/>
+    <path d="M304 305L320 313L336 305L333 321L320 327L307 321Z" fill="#cfcfcb" stroke="#17181a" stroke-width="3"/>
+    <path d="M309 313v8m8-6v8m8-8v7m8-10v7" stroke="#343538" stroke-width="2"/>
+    <path d="M295 254Q273 243 253 239L232 225Q254 228 277 232L300 245M345 254Q367 243 387 239L408 225Q386 228 363 232L340 245" fill="#dededb" stroke="#17181a" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M317 237L309 219L316 204L321 187L327 205L333 218L324 238Z" fill="#ef7d17" stroke="#17181a" stroke-width="4"/>
+    <path d="M180 273l-14-12 17 4m276 8 14-12-17 4M193 382l-17 9 10-17m261 8 17 9-10-17M246 406l-20 11 8-16m160 5 20 11-8-16" fill="#d9d9d5" stroke="#17181a" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="1.8s" repeatCount="indefinite"/>
+  </g>
+  <text x="320" y="421" text-anchor="middle" fill="#c9cbd0" font-family="sans-serif" font-size="8" letter-spacing=".5">EDAD <tspan id="age-value">14 ciclos</tspan> · HAMBRE <tspan id="hunger-value">40%</tspan> · ENERGÍA <tspan id="energy-value">70%</tspan> · CUIDADO <tspan id="care-value">0</tspan></text>
+  <path d="M176 465h288" stroke="#131417" stroke-width="2"/>
+  <circle cx="184" cy="465" r="5" fill="#202127"/><circle cx="456" cy="465" r="5" fill="#202127"/>
 </svg>
