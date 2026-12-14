@@ -48,10 +48,12 @@ def draw_digimon(root: ET.Element, stage: str) -> None:
     portrait = next((node for node in root.iter(svg_tag("g")) if node.get("id") == "digimon"), None)
     if portrait is None:
         raise ValueError("digimon.svg is missing the digimon drawing group")
+    stage_name = text_element(root, "stage-name")
+    root.remove(stage_name)
     portrait.clear()
     portrait.set("id", "digimon")
     transform = (
-        "translate(64 100) scale(.8 .68)"
+        "translate(0 0)"
         if stage == "SkullGreymon"
         else "translate(120 140) scale(.9)"
     )
@@ -72,12 +74,12 @@ def draw_digimon(root: ET.Element, stage: str) -> None:
         add(
             drawing,
             "image",
-            x="174",
-            y="236",
-            width="292",
-            height="180",
+            x="162",
+            y="201",
+            width="316",
+            height="238",
             href=f"data:image/webp;base64,{image_data}",
-            preserveAspectRatio="xMidYMid meet",
+            preserveAspectRatio="xMidYMid slice",
         )
     else:
         if stage == "Agumon":
@@ -97,6 +99,7 @@ def draw_digimon(root: ET.Element, stage: str) -> None:
         add(drawing, "ellipse", cx="222", cy="219", rx="7", ry="10", fill="#292929")
         add(drawing, "ellipse", cx="260", cy="219", rx="7", ry="10", fill="#292929")
         add(drawing, "path", d="M229 246 Q241 255 253 246", fill="none", stroke="#4b3028", **{"stroke-width": "4", "stroke-linecap": "round"})
+    root.insert(list(root).index(portrait) + 1, stage_name)
 
 
 def main() -> None:
