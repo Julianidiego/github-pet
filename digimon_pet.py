@@ -71,15 +71,25 @@ def draw_digimon(root: ET.Element, stage: str) -> None:
 
     if stage == "SkullGreymon":
         image_data = base64.b64encode(SKULLGREYMON_IMAGE.read_bytes()).decode("ascii")
+        defs = next((node for node in root.iter(svg_tag("defs"))), None)
+        if defs is not None:
+            existing_clip = next(
+                (node for node in defs.iter(svg_tag("clipPath")) if node.get("id") == "pet-screen"),
+                None,
+            )
+            if existing_clip is None:
+                clip = add(defs, "clipPath", id="pet-screen")
+                add(clip, "rect", x="162", y="201", width="316", height="238", rx="6")
         add(
             drawing,
             "image",
-            x="162",
+            x="120",
             y="201",
-            width="316",
+            width="400",
             height="238",
             href=f"data:image/webp;base64,{image_data}",
             preserveAspectRatio="xMidYMid slice",
+            **{"clip-path": "url(#pet-screen)"},
         )
     else:
         if stage == "Agumon":
