@@ -2,12 +2,14 @@
 """Advance the Digimon V-Pet state stored in digimon.svg."""
 
 from pathlib import Path
+import base64
 import xml.etree.ElementTree as ET
 
 SVG_PATH = Path(__file__).with_name("digimon.svg")
 SVG_NS = "http://www.w3.org/2000/svg"
 ET.register_namespace("", SVG_NS)
 STAGES = ["Botamon", "Koromon", "Agumon", "Greymon", "SkullGreymon"]
+SKULLGREYMON_IMAGE = Path(__file__).with_name("SkullGreymon_B_vg.webp")
 COLORS = {
     "Botamon": "#f4a261",
     "Koromon": "#f28482",
@@ -66,15 +68,17 @@ def draw_digimon(root: ET.Element, stage: str) -> None:
     )
 
     if stage == "SkullGreymon":
-        add(drawing, "path", d="M293 296Q280 274 291 248Q298 233 320 232Q342 233 349 248Q360 274 347 296L340 323Q320 336 300 323Z", fill=color, stroke="#17181a", **{"stroke-width": "5"})
-        add(drawing, "path", d="M300 270Q320 257 340 270L337 300Q320 314 303 300Z", fill="#27282a", stroke="#77787b", **{"stroke-width": "3"})
-        add(drawing, "path", d="M304 305L320 313L336 305L333 321L320 327L307 321Z", fill="#cfcfcb", stroke="#17181a", **{"stroke-width": "3"})
-        add(drawing, "path", d="M295 254Q273 243 253 239L232 225Q254 228 277 232L300 245M345 254Q367 243 387 239L408 225Q386 228 363 232L340 245", fill="#dededb", stroke="#17181a", **{"stroke-width": "5", "stroke-linejoin": "round"})
-        add(drawing, "path", d="M317 237L309 219L316 204L321 187L327 205L333 218L324 238Z", fill="#ef7d17", stroke="#17181a", **{"stroke-width": "4"})
-        add(drawing, "path", d="M280 301Q244 280 208 286L181 273M360 301Q396 280 432 286L459 273M282 325Q247 334 220 359L193 382M358 325Q393 334 420 359L447 382", fill="none", stroke="#d8d8d6", **{"stroke-width": "7", "stroke-linecap": "round", "stroke-linejoin": "round"})
-        add(drawing, "path", d="M304 329Q278 342 283 370L302 383L320 371L338 383L357 370Q362 342 336 329Z", fill="#dadad7", stroke="#17181a", **{"stroke-width": "5"})
-        add(drawing, "path", d="M320 292L320 346M307 299L333 299M306 314L334 314M308 329L332 329M301 355L276 386L246 406M339 355L364 386L394 406", fill="none", stroke="#ececea", **{"stroke-width": "6", "stroke-linecap": "round"})
-        add(drawing, "path", d="M300 305L320 313L340 305L333 321L320 327L307 321", fill="none", stroke="#55565a", **{"stroke-width": "2"})
+        image_data = base64.b64encode(SKULLGREYMON_IMAGE.read_bytes()).decode("ascii")
+        add(
+            drawing,
+            "image",
+            x="174",
+            y="236",
+            width="292",
+            height="180",
+            href=f"data:image/webp;base64,{image_data}",
+            preserveAspectRatio="xMidYMid meet",
+        )
     else:
         if stage == "Agumon":
             add(drawing, "path", d="M190 188 L205 150 L222 178 L240 143 L255 178 L277 151 L292 190", fill="#5b8c5a")
